@@ -1,0 +1,25 @@
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Composer / PHP
+backend/vendor/
+backend/.env
+backend/.env.local
+backend/.env.*.php
+
+# Laravel
+backend/storage/
+backend/bootstrap/cache/
+backend/.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Logs folder
+logs/

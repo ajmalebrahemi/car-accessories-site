@@ -1,0 +1,35 @@
+{
+  "name": "car-accessories-frontend",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "ng": "ng",
+    "start": "ng serve --host 0.0.0.0 --port 4200",
+    "build": "ng build",
+    "test": "ng test",
+    "lint": "ng lint",
+    "e2e": "ng e2e"
+  },
+  "dependencies": {
+    "@angular/animations": "~15.2.0",
+    "@angular/common": "~15.2.0",
+    "@angular/compiler": "~15.2.0",
+    "@angular/core": "~15.2.0",
+    "@angular/forms": "~15.2.0",
+    "@angular/platform-browser": "~15.2.0",
+    "@angular/platform-browser-dynamic": "~15.2.0",
+    "@angular/router": "~15.2.0",
+    "bootstrap": "^5.3.0",
+    "aos": "^2.3.4",
+    "ngx-toastr": "^14.2.1",
+    "rxjs": "~7.8.0",
+    "tslib": "^2.4.0",
+    "zone.js": "~0.12.0"
+  },
+  "devDependencies": {
+    "@angular/cli": "~15.2.0",
+    "@angular/compiler-cli": "~15.2.0",
+    "@angular-devkit/build-angular": "~15.2.0",
+    "typescript": "~4.9.3"
+  }
+}

@@ -1,0 +1,25 @@
+<div class="admin-container">
+  <h2>Admin Dashboard</h2>
+  <button class="btn btn-primary mb-3">Create Product</button>
+  <table class="table table-striped">
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Name</th>
+        <th>Price</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let p of products; let i = index">
+        <td>{{ i + 1 }}</td>
+        <td>{{ p.name }}</td>
+        <td class="text-danger">${{ p.price }}</td>
+        <td>
+          <button class="btn btn-sm btn-outline-secondary">Edit</button>
+          <button class="btn btn-sm btn-danger" (click)="deleteProduct(p.id)">Delete</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
